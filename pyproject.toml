@@ -1,0 +1,14 @@
+[project]
+name = "synthetic-generic"
+version = "0.1.0"
+description = "BM25-retrieved ICL pipeline for Chagatai to Kazakh synthetic translations"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bert-score>=0.3.13",
+    "groq>=1.1.0",
+    "mlflow>=3.0.0",
+    "rank-bm25>=0.2.2",
+    "sacrebleu>=2.5.1",
+    "tqdm>=4.69.0",
+]
